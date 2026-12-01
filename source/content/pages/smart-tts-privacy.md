@@ -1,7 +1,7 @@
 title: Smart TTS privacy policy
 description: What Smart TTS does with your data: speech stays on your phone, nothing is sold or shared, and reports are sent only when you agree.
 ---
-Last updated: 27 November 2026
+Last updated: 2 December 2026
 
 Smart TTS is a speech app for blind and visually impaired people, made by Muhammad Waqas (Blind World Hub). I made it for myself and my friends first, and I treat your privacy the way I want mine treated. This page explains, in plain words, what the app does with your data.
 
@@ -15,6 +15,8 @@ Smart TTS is a speech app for blind and visually impaired people, made by Muhamm
 ## Speech
 
 Smart TTS works as a speech engine for your screen reader and other apps. The text it reads is spoken by the voice engines installed on your phone, such as Speech Services by Google. Smart TTS does not send that text anywhere. Those voice engines are separate apps; some of them can use online voices, and their own privacy policies apply to them.
+
+To tell languages apart, Smart TTS (version 1.7.3 and newer) uses Google's language identification (ML Kit), which is built into Smart TTS and works only on your phone. The text is not sent anywhere, and the way ML Kit could send usage figures to Google is switched off in Smart TTS, so ML Kit sends nothing either.
 
 To make speech start faster, Smart TTS can keep the sound of a few words ready for a short time. This stays in the phone's memory only, is never saved and is never sent.
 
