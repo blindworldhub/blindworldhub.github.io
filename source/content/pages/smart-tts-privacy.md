@@ -1,7 +1,7 @@
 title: Smart TTS privacy policy
 description: What Smart TTS does with your data: speech stays on your phone, nothing is sold or shared, and reports are sent only when you agree.
 ---
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 Smart TTS is a speech app for blind and visually impaired people, made by Muhammad Waqas (Blind World Hub). I made it for myself and my friends first, and I treat your privacy the way I want mine treated. This page explains, in plain words, what the app does with your data.
 
@@ -18,7 +18,9 @@ Smart TTS works as a speech engine for your screen reader and other apps. The te
 
 To tell languages apart, Smart TTS (version 1.7.3 and newer) uses Google's language identification (ML Kit), which is built into Smart TTS and works only on your phone. The text is not sent anywhere, and the way ML Kit could send usage figures to Google is switched off in Smart TTS, so ML Kit sends nothing either.
 
-To make speech start faster, Smart TTS can keep the sound of a few words ready for a short time. This stays in the phone's memory only, is never saved and is never sent.
+Since version 1.7.4, Smart TTS also has its own model of languages that share their letters, such as Urdu, Punjabi, Saraiki, Sindhi, Hindi, Marathi, Nepali and Bengali. It is built into the app, works only on your phone, and sends nothing anywhere.
+
+To make speech start faster, Smart TTS can keep the sound of a few words ready for a short time, in the phone's memory. Since version 1.7.4, short pieces of up to 40 letters that you heard at least twice, such as button names or "Screen locked", are also kept as sound in the app's private cache folder, so they are said at once after a restart. Only the sound is kept, under a one-way code: never the text, and never a piece with a number of four digits or more. No other app can read this folder; it holds at most 60 MB, a piece not used for 30 days is deleted, you can empty it at any time (Clear cache in the app's settings), and it is removed with the app. Nothing of it is ever sent.
 
 ## The Smart TTS helper (accessibility service)
 
@@ -83,3 +85,7 @@ If this policy changes, the new version will be published on this page, with a n
 ## Contact
 
 Muhammad Waqas, Blind World Hub. E-mail: [blindworldhub786@gmail.com](mailto:blindworldhub786@gmail.com). You can also reach me through the [Contact page](/contact/).
+
+## Open data and licenses
+
+Smart TTS's own language model was trained on open data: the PALI data of Perso-Arabic scripts by Sina Ahmadi and others ([github.com/sinaahmadi/PersoArabicLID](https://github.com/sinaahmadi/PersoArabicLID), Copyright (c) 2023 Sina Ahmadi, MIT License), and the native-script data of IndicLID by AI4Bharat ([github.com/AI4Bharat/IndicLID](https://github.com/AI4Bharat/IndicLID), released under CC0). Parts of these texts come from Wikipedia, available under the Creative Commons Attribution-ShareAlike License; the model file made from them is shared under the same license. Other languages are told apart by Google ML Kit's language identification, built into the app (ML Kit Terms of Service). The full list is in the app, on About and guide, Licenses.
