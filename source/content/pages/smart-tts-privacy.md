@@ -1,7 +1,7 @@
 title: Smart TTS privacy policy
 description: What Smart TTS does with your data: speech stays on your phone, nothing is sold or shared, and reports are sent only when you agree.
 ---
-Last updated: 4 December 2026
+Last updated: 5 December 2026
 
 Smart TTS is a speech app for blind and visually impaired people, made by Muhammad Waqas (Blind World Hub). I made it for myself and my friends first, and I treat your privacy the way I want mine treated. This page explains, in plain words, what the app does with your data.
 
@@ -20,7 +20,7 @@ To tell languages apart, Smart TTS (version 1.7.3 and newer) uses Google's langu
 
 Since version 1.7.4, Smart TTS also has its own model of languages that share their letters, such as Urdu, Punjabi, Saraiki, Sindhi, Hindi, Marathi, Nepali and Bengali. It is built into the app, works only on your phone, and sends nothing anywhere.
 
-Since version 1.7.5, Smart TTS has its own voices (Piper voices made by others and published on Hugging Face). None of them is in the app: a voice is downloaded from Hugging Face (huggingface.co) only when you press Download for it on the Voices page. Like any download, Hugging Face sees your internet address; nothing about you and nothing of the text you listen to is sent. The voice stays in the app's private storage, speaks on your phone without the internet, and you can remove it at any time.
+Since version 1.7.5, Smart TTS has its own voices (Piper voices made by others and published on Hugging Face). Since version 1.7.6, these are Urdu and Hindi voices only. None of them is in the app: a voice is downloaded from Hugging Face (huggingface.co) only when you press Download for it on the Voices page. Like any download, Hugging Face sees your internet address; nothing about you and nothing of the text you listen to is sent. The voice stays in the app's private storage, speaks on your phone without the internet, and you can remove it at any time.
 
 When the helper is on and you gave some apps their own settings (Settings for each app), Smart TTS uses the helper to know which app is open, only to use that app's settings; this stays on your phone.
 
@@ -63,7 +63,7 @@ Before a report is sent, the spoken text, names, long numbers and e-mail address
 
 ## Log for help
 
-"Keep a log for help" is off until you turn it on. The log stays on your phone. You decide what happens with it: share it, save it, or send it to me. When you send it to me, you can choose to include the recording of what Smart TTS said (the sound log), and, only when you tick Include spoken text, the words that were spoken. If you send it, it is used only to help you, and only I can read it. You can delete the log at any time from the app.
+"Keep a log for help" is off until you turn it on. The log stays on your phone. You decide what happens with it: share it, save it, or send it to me. Since version 1.7.6 the log is text only: Smart TTS keeps no recording of what it said (no sound log). When you send it to me, the words that were spoken are in it only when you tick Include spoken text. If you send it, it is used only to help you, and only I can read it. You can delete the log at any time from the app.
 
 ## Permissions
 
@@ -104,33 +104,6 @@ The voices are Piper voices made by the people named below; each one is download
 - Pratham (Hindi): by PravalX; AI4Bharat IndicNLP data (rhasspy/piper-voices), license CC BY-NC-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/pratham/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/pratham/medium)
 - Priyamvada (Hindi): by PravalX; AI4Bharat IndicNLP data (rhasspy/piper-voices), license CC BY-NC-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada/medium)
 - Rohan (Hindi): by IIT Madras Indic TTS data (Hindi male) (rhasspy/piper-voices), license IIT Madras Indic TTS license, [huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/rohan/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/rohan/medium)
-- OpenSLR (Marathi): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/mr/mr_IN/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/mr/mr_IN/google/medium)
-- OpenSLR (Bengali): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/bn/bn_BD/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/bn/bn_BD/google/medium)
-- Chitwan (Nepali): by OHF-Voice voice datasets (rhasspy/piper-voices), license CC0, [huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/chitwan/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/chitwan/medium)
-- OpenSLR (Nepali): by Google crowd-sourced recordings on OpenSLR (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/google/medium)
-- Seto Bagh (Nepali): by Wiseyak, license OpenRAIL, [huggingface.co/Wiseyak/piper_tts](https://huggingface.co/Wiseyak/piper_tts)
-- Maya (Telugu): by IIT Madras Indic TTS data (rhasspy/piper-voices), license IIT Madras Indic TTS license, [huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/maya/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/maya/medium)
-- Padmavathi (Telugu): by AI4Bharat IndicVoices-R data (rhasspy/piper-voices), license CC BY 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/padmavathi/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/padmavathi/medium)
-- Venkatesh (Telugu): by AI4Bharat IndicVoices-R data (rhasspy/piper-voices), license CC BY 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/venkatesh/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/venkatesh/medium)
-- OpenSLR (Tamil): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/ta/ta_IN/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ta/ta_IN/google/medium)
-- Rasa female (Tamil): by tinisoft; AI4Bharat Rasa data, license CC BY 4.0, [huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium](https://huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium)
-- Rasa male (Tamil): by tinisoft; AI4Bharat Rasa data, license CC BY 4.0, [huggingface.co/tinisoft/piper-ta_IN-rasa_male-medium](https://huggingface.co/tinisoft/piper-ta_IN-rasa_male-medium)
-- Valluvar (Tamil): by Jeyaram-K, license Apache 2.0, [huggingface.co/Jeyaram-K/piper-tamil-voices/tree/main/ta_IN-ValluvarNeural-medium](https://huggingface.co/Jeyaram-K/piper-tamil-voices/tree/main/ta_IN-ValluvarNeural-medium)
-- Arjun (Malayalam): by Indic TTS Malayalam speech corpus (rhasspy/piper-voices), license see its page, [huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/arjun/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/arjun/medium)
-- Meera (Malayalam): by Indic TTS Malayalam speech corpus (rhasspy/piper-voices), license see its page, [huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/meera/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/meera/medium)
-- OpenSLR (Gujarati): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/gu/gu_IN/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/gu/gu_IN/google/medium)
-- OpenSLR (Kannada): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/kn/kn_IN/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/kn/kn_IN/google/medium)
-- OpenSLR (Sinhala): by Google crowd-sourced recordings on OpenSLR and CMU Indic (rhasspy/piper-voices), license CC BY-SA 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/si/si_LK/google/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/si/si_LK/google/medium)
-- Sinhala (Sinhala): by chan4lk, license MIT, [huggingface.co/chan4lk/piper-tts-sinhala](https://huggingface.co/chan4lk/piper-tts-sinhala)
-- Dilu (Sinhala): by chaturadilan, license MIT, [huggingface.co/chaturadilan/dilu-tts/tree/main/onnx](https://huggingface.co/chaturadilan/dilu-tts/tree/main/onnx)
-- Amir (Persian): by Datacula TTS data (rhasspy/piper-voices), license CC0, [huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir/medium)
-- Ganji (Persian): by Datacula TTS data (rhasspy/piper-voices), license CC0, [huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji/medium)
-- Ganji Adabi (Persian): by Datacula TTS data (rhasspy/piper-voices), license CC0, [huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji_adabi/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji_adabi/medium)
-- Gyro (Persian): by gyroing (rhasspy/piper-voices), license see its page, [huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/gyro/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/gyro/medium)
-- Reza Ibrahim (Persian): by Hedayatfar and Ibrahim Walk Quran audio data by mah92 (rhasspy/piper-voices), license CC0, [huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/reza_ibrahim/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/reza_ibrahim/medium)
-- Kareem (Arabic): by arabicttstrain data by Ali Mokhammad (rhasspy/piper-voices), license see its page, [huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/kareem/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/kareem/medium)
-- ClArTTS (Arabic): by ClArTTS classical Arabic audiobook data (rhasspy/piper-voices), license CC BY 4.0, [huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium](https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium)
-- Spicor (English (India)): by NavGurukul, license AGPL 3.0, [huggingface.co/navgurukul-ai-labs/text-to-speech-en-IN-piper](https://huggingface.co/navgurukul-ai-labs/text-to-speech-en-IN-piper)
 
 They speak inside Smart TTS with [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) by k2-fsa (version 1.13.8, Apache License 2.0), [ONNX Runtime](https://github.com/microsoft/onnxruntime) by Microsoft (MIT License), [piper-phonemize](https://github.com/rhasspy/piper-phonemize) (MIT License) and [eSpeak NG](https://github.com/espeak-ng/espeak-ng) with its language data (GNU General Public License version 3 or later; the source as used here is at [github.com/csukuangfj/espeak-ng](https://github.com/csukuangfj/espeak-ng)).
 
