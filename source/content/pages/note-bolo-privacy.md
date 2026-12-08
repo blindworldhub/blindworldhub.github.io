@@ -8,7 +8,7 @@ Note Bolo is an app for blind and visually impaired people. You hold a banknote 
 ## The short version
 
 - Pictures from the camera are looked at on your phone only. They are never saved and never sent anywhere.
-- Note Bolo has no account, no sign up, no advertising and no tracking.
+- Note Bolo has no account, no sign up, no advertising and no tracking. It has no analytics or crash reporting tools, and none of the libraries inside it sends anything.
 - Note Bolo does not collect, sell or share any personal data.
 - The log for help stays on your phone. It leaves the phone only if you save or share it yourself.
 
