@@ -23,7 +23,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/AtkinsonHyperlegible-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/AtkinsonHyperlegible-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=202612111453">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612112043">
 <script>(function(){var d=document.documentElement;d.className+=' js';try{var s=localStorage,t=s.getItem('bwh-text');if(t)d.style.setProperty('--scale',t);if(s.getItem('bwh-contrast')==='1')d.setAttribute('data-contrast','high');var th=s.getItem('bwh-theme');if(th)d.setAttribute('data-theme',th);if(s.getItem('bwh-motion')==='0')d.setAttribute('data-motion','off');}catch(e){}})();</script>
 
 </head>
@@ -64,14 +64,16 @@
   </div>
 </header>
 <main id="main" tabindex="-1">
-<div class="page-head"><div class="wrap"><h1>Note Bolo privacy policy</h1></div></div><div class="wrap page-body prose"><p>Last updated: 8 December 2026</p>
+<div class="page-head"><div class="wrap"><h1>Note Bolo privacy policy</h1></div></div><div class="wrap page-body prose"><p>Last updated: 12 December 2026</p>
 <p>Note Bolo is an app for blind and visually impaired people. You hold a banknote in front of the phone&#x27;s camera and Note Bolo says its value, for example &quot;Pakistani 500 rupees&quot;. It is made by Blind World Hub Labs (Muhammad Waqas, Blind World Hub). This page explains, in plain words, what the app does with your data.</p>
 <h2>The short version</h2>
 <ul><li>Pictures from the camera are looked at on your phone only. They are never saved and never sent anywhere.</li><li>Note Bolo has no account, no sign up, no advertising and no tracking. It has no analytics or crash reporting tools, and none of the libraries inside it sends anything.</li><li>Note Bolo does not collect, sell or share any personal data.</li><li>The log for help stays on your phone. It leaves the phone only if you save or share it yourself.</li></ul>
 <h2>The camera</h2>
-<p>Note Bolo asks for the Camera permission, because it needs the camera to see the note. Each picture is checked by the currency models inside the app, on your phone, and is then thrown away. No picture is kept on the phone, and no picture is ever sent to the internet, to me or to anyone else. The flashlight is turned on only when you turn it on, or in the dark if you choose that in Settings.</p>
+<p>Note Bolo asks for the Camera permission, because it needs the camera to see the note. Each picture is checked by the currency models inside the app, on your phone, and is then thrown away. No picture is kept on the phone, and no picture is ever sent to the internet, to me or to anyone else. The flashlight is turned on when you turn it on, and, from version 1.1, by the app itself when the picture is dark or the note is not clear; it goes off by itself again.</p>
 <h2>The internet</h2>
-<p>Note Bolo uses the internet only to download the models of a currency, when you press Download for that currency in Settings, Download currencies. The models come from this website (blindworldhub.github.io), which is hosted by GitHub. Like any download, GitHub sees your phone&#x27;s internet address; nothing about you, no picture and nothing from your phone is sent. Every downloaded file is checked before it is used. After the download, Note Bolo works without the internet.</p>
+<p>Note Bolo uses the internet only to download the models of a currency: when you press Download for that currency in Settings, Download currencies, and, from version 1.1, by itself when a currency you already downloaded gets a new model (for example the new Indian rupee model). From version 1.1 the models come from our own server, notebolo.blindworldhub786.workers.dev, which runs on Cloudflare; version 1.0 downloads them from this website (blindworldhub.github.io), which is hosted by GitHub. Like any download, Cloudflare or GitHub sees your phone&#x27;s internet address; nothing about you, no picture and nothing from your phone is sent, and our server keeps no list of who downloaded. Every downloaded file is checked before it is used. After the download, Note Bolo works without the internet.</p>
+<h2>The voice</h2>
+<p>Note Bolo says the value with the speech engine on your phone: the phone&#x27;s default voice, or, from version 1.1, the engine you choose in Settings, Select TTS engine. Only the words to say (such as &quot;Indian 100 rupees&quot;) are given to that engine. A speech engine is a separate app with its own privacy policy.</p>
 <h2>Log for help</h2>
 <p>&quot;Keep a log for help&quot; notes what happened in the app, such as the value that was found, how sure the models were, how long it took, and any error, with the phone&#x27;s make, model and Android version, so a problem can be found. It never holds a picture from the camera. The log stays in the app&#x27;s own storage on your phone. Only when you press Save log do you choose where the file goes, and if you send it to me, it is used only to help you. When &quot;Keep a log for help&quot; is off, only errors are noted. You can delete the log at any time with Clear log.</p>
 <h2>Permissions</h2>
@@ -88,7 +90,7 @@
 <h2>Contact</h2>
 <p>Blind World Hub Labs (Muhammad Waqas). E-mail: <a href="mailto:blindworldhub786@gmail.com">blindworldhub786@gmail.com</a>. You can also reach me through the <a href="/contact/">Contact page</a>.</p>
 <h2>Models and licenses</h2>
-<ul><li>Microsoft BankNote-Net encoder, Copyright Microsoft Corporation, MIT License; BankNote-Net dataset, Microsoft, Community Data License Agreement Permissive 2.0. Note Bolo&#x27;s currency models were trained on its embeddings.</li><li>BoltaNote, Pakistani banknote model, Copyright 2026 Hassan Ali Mehdi, MIT License, trained on the Pakistan Image Currency Dataset (CC0).</li><li>Imagenette by fast.ai, Apache License 2.0: photos without notes, used only for training.</li><li>Libraries: AndroidX and CameraX (Apache License 2.0), LiteRT by Google (Apache License 2.0), ONNX Runtime by Microsoft (MIT License), Kotlin standard library (Apache License 2.0).</li></ul></div>
+<ul><li>Microsoft BankNote-Net encoder, Copyright Microsoft Corporation, MIT License; BankNote-Net dataset, Microsoft, Community Data License Agreement Permissive 2.0. Note Bolo&#x27;s currency models were trained on its embeddings.</li><li>BoltaNote, Pakistani banknote model, Copyright 2026 Hassan Ali Mehdi, MIT License, trained on the Pakistan Image Currency Dataset (CC0).</li><li>Imagenette by fast.ai, Apache License 2.0: photos without notes, used only for training.</li><li>The Indian rupee model of version 1.1 also used photos of Indian notes taken for Note Bolo (only to match phone cameras; no person is in them).</li><li>Libraries: AndroidX and CameraX (Apache License 2.0), LiteRT by Google (Apache License 2.0), ONNX Runtime by Microsoft (MIT License), Kotlin standard library (Apache License 2.0).</li></ul></div>
 </main>
 <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
 <footer class="site-foot">
@@ -112,7 +114,7 @@
   </div>
   <p class="wrap copyright">Copyright 2026 Blind World Hub. Apps belong to their developers.</p>
 </footer>
-<script src="/assets/js/site.js?v=202612111453" defer></script>
+<script src="/assets/js/site.js?v=202612112043" defer></script>
 
 
 </body>
