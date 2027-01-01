@@ -1,16 +1,25 @@
 title: Smart Reader privacy policy
-description: What Smart Reader does with your documents: they stay on your phone, there is no account, no advertising and no tracking, and online services are off until you switch them on.
+description: What Smart Reader does with your documents: they stay on your phone, there is no advertising and no tracking, and online services are off until you switch them on.
 ---
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
 Smart Reader is an app for blind and visually impaired people that reads PDF files, scanned books, pictures, camera pages, Word files, web pages and other documents aloud. It is made by Blind World Hub Labs (Muhammad Waqas, Blind World Hub). This page explains, in plain words, what the app does with your data.
 
 ## The short version
 
 - Your documents stay on your phone.
-- There is no account, no sign up, no advertising and no tracking.
+- You sign in with your Google account. Your name and e-mail address stay on your phone.
+- There is no advertising and no tracking.
 - The developer receives none of your documents and no data about you from the app, and never sells anything about you.
 - Online services are off until you switch them on yourself with your own key. Only then is a page or its text sent to the service you chose.
+
+## Your account
+
+Smart Reader asks you to sign in once with your Google account. Google gives the app your name and e-mail address, and the app uses them only to show who is signed in. They are kept only on your phone; they are not sent to the developer or to anyone else. The app never sees your Google password. Google knows that you signed in to Smart Reader, under [Google's privacy policy](https://policies.google.com/privacy).
+
+## Deleting your account
+
+In the app, open Settings, then Account, then Delete account. This deletes your name, your e-mail address and everything kept in the app from your phone at once. Uninstalling the app does the same. Because the developer's side keeps no account data, nothing is left to delete there. To also take Smart Reader off your Google account, open [your Google account's connections](https://myaccount.google.com/connections). If you cannot open the app or need help, write to [blindworldhub786@gmail.com](mailto:blindworldhub786@gmail.com).
 
 ## Your documents
 
@@ -32,6 +41,7 @@ Smart Reader speaks with the speech engine you choose on your phone. Speech engi
 
 - To download reading files for more languages from Google Play services, Hugging Face (huggingface.co) and GitHub, and languages for translation on the phone from Google.
 - To open a web page, when you ask for it.
+- To sign in with Google, once.
 - For the optional online services below.
 
 As with every download, the website sees your internet address and what was asked for. It sees nothing of your documents.
@@ -59,6 +69,7 @@ The log is kept only on your phone. It holds the phone model, the accessibility 
 - Camera: to take a photo of a page and for live reading.
 - Internet and network state: for the uses described above.
 - Notifications, running in the background and keeping the phone awake: to go on reading aloud, preparing a book or making an audio book while the screen is off.
+- Fingerprint and biometrics: comes with Google's sign-in library. Smart Reader does not ask for or read your fingerprint.
 - Storage (Android 9 and older only): to save audio books and Word files.
 
 Smart Reader does not use your location, contacts, calls, SMS or microphone.
